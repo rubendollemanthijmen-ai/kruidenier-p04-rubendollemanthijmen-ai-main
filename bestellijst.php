@@ -2,7 +2,7 @@
 include 'inc/init.php';
 requireRole(array('filiaalmanager', 'kassamedewerker', 'magazijnchef'));
 
-// Deze tabel bewaart producten die besteld moeten worden.
+// Deze tabel bewaart producten die besteld moeten gaan worden.
 function zorgVoorBestellijstTabel($dbconn)
 {
     $dbconn->exec(
