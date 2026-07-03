@@ -1,0 +1,112 @@
+/* Bovenste navigatiebalk. */
+.topnav {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    min-height: 62px;
+    padding: 0 24px;
+    background: var(--nav-bg);
+    border-bottom: 3px solid var(--accent);
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--text);
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+/* Logo linksboven met gradient-rand. */
+.brand-logo-wrap {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 92px;
+    height: 46px;
+    padding: 2px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--accent), #f0b36a, var(--accent));
+}
+
+.brand-logo-wrap img {
+    height: 100%;
+    border-radius: 10px;
+    object-fit: contain;
+    background: var(--bg-panel);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 4px;
+    flex: 1;
+}
+
+.nav-links a,
+.nav-user a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 36px;
+    padding: 8px 10px;
+    border-radius: 6px;
+    color: var(--text);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.nav-links a:hover,
+.nav-links a.active,
+.nav-user a:hover {
+    background: var(--accent);
+    color: var(--white);
+}
+
+.nav-user {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* Paginering onder de voorraadlijst. */
+.pagination {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 18px;
+}
+
+.pagination a {
+    min-width: 36px;
+    padding: 8px 10px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    color: var(--text);
+    text-align: center;
+    text-decoration: none;
+}
+
+.pagination a.curPage,
+.pagination a:hover {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--white);
+}
+
+@media (max-width: 900px) {
+    .topnav {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 12px;
+    }
+
+    .nav-user {
+        width: 100%;
+        justify-content: space-between;
+    }
+}
